@@ -1,4 +1,6 @@
-idade = 15
+nome = "Joaquim"
+email = "joaquim@gamil.com"
+idade = 34
 if idade >= 18:
     print('Maior de idade')
 else:
