@@ -14,6 +14,9 @@ elif operador == "-":
 elif operador == "*":
     print(f'Resultado : {num1*num2:.2f}')
 elif operador == "/":
-    print(f'Resultado : {num1/num2:.2f}')
+    if num2 == 0:
+        print('Não é possível dividir por zero.')
+    else:
+        print(f'Resultado : {num1/num2:.2f}')
 else:
     print('Operador indisponivel')
